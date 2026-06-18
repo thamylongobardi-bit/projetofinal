@@ -1,0 +1,196 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f3f4f6;
+display:flex;
+}
+
+.sidebar{
+width:220px;
+height:100vh;
+background:#ffffff;
+border-right:1px solid #ddd;
+padding:20px;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+margin-bottom:30px;
+}
+
+.menu{
+list-style:none;
+}
+
+.menu li{
+padding:12px;
+margin-bottom:8px;
+border-radius:8px;
+cursor:pointer;
+}
+
+.menu li.active{
+background:#dbeafe;
+}
+
+.menu li:hover{
+background:#eef2ff;
+}
+
+.main{
+flex:1;
+padding:20px;
+}
+
+.topbar{
+background:#fff;
+padding:15px;
+border-radius:10px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+margin-bottom:20px;
+}
+
+.search{
+width:50%;
+padding:10px;
+border:1px solid #ccc;
+border-radius:5px;
+}
+
+h1{
+margin-bottom:5px;
+}
+
+.subtitle{
+color:#666;
+margin-bottom:25px;
+}
+
+.subjects{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:15px;
+margin-bottom:30px;
+}
+
+.subject-card{
+background:#fff;
+border-radius:10px;
+padding:20px;
+text-align:center;
+border:1px solid #ddd;
+}
+
+.progress-circle{
+width:70px;
+height:70px;
+border-radius:50%;
+border:6px solid #3b82f6;
+display:flex;
+align-items:center;
+justify-content:center;
+margin:10px auto;
+}
+
+.btn{
+width:100%;
+padding:10px;
+border:none;
+background:#3b82f6;
+color:#fff;
+border-radius:8px;
+cursor:pointer;
+margin-top:10px;
+}
+
+.content{
+display:grid;
+grid-template-columns:2fr 1fr;
+gap:20px;
+}
+
+.trilha{
+background:#fff;
+border-radius:10px;
+padding:20px;
+border:1px solid #ddd;
+}
+
+.section{
+margin-top:15px;
+}
+
+.section-title{
+background:#e5e7eb;
+padding:10px;
+border-radius:5px;
+font-weight:bold;
+}
+
+.topic{
+display:flex;
+justify-content:space-between;
+padding:10px;
+border-bottom:1px solid #eee;
+}
+
+.right-column{
+display:flex;
+flex-direction:column;
+gap:20px;
+}
+
+.card{
+background:#fff;
+border-radius:10px;
+padding:20px;
+border:1px solid #ddd;
+}
+
+.card h3{
+margin-bottom:15px;
+}
+
+.lesson-box{
+background:#f3f4f6;
+padding:15px;
+border-radius:8px;
+}
+
+.exercise{
+background:#f3f4f6;
+padding:15px;
+border-radius:8px;
+margin-top:10px;
+}
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    margin: 10px 0;
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px;
+    background-color: #1e3a8a;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background-color: #2563eb;
+    transform: translateX(5px);
+}

@@ -1,0 +1,257 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+
+body{
+background-color: #f5f7fa;
+}
+
+/* LAYOUT */
+
+.container{
+display: flex;
+min-height: 100vh;
+}
+
+/* MENU LATERAL */
+
+.sidebar{
+width: 260px;
+background-color: #fff;
+border-right: 1px solid #ddd;
+padding: 20px;
+}
+
+.logo{
+text-align: center;
+margin-bottom: 30px;
+}
+
+.sidebar ul{
+list-style: none;
+}
+
+.sidebar li{
+padding: 12px;
+margin-bottom: 8px;
+border-radius: 8px;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.sidebar li:hover{
+background-color: #eef3ff;
+}
+
+.active{
+background-color: #dbe7ff;
+font-weight: bold;
+}
+
+.motivacao{
+margin-top: 50px;
+padding: 20px;
+border: 1px solid #ddd;
+border-radius: 10px;
+}
+
+.motivacao h3{
+margin-bottom: 10px;
+}
+
+.motivacao p{
+color: #666;
+}
+
+/* CONTEÚDO */
+
+.content{
+flex: 1;
+padding: 30px;
+}
+
+/* TOPO */
+
+.topbar{
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin-bottom: 25px;
+}
+
+.topbar input{
+width: 500px;
+padding: 10px;
+border: 1px solid #ccc;
+border-radius: 6px;
+}
+
+.usuario{
+display: flex;
+align-items: center;
+gap: 15px;
+}
+
+/* TÍTULO */
+
+.titulo{
+margin-bottom: 25px;
+}
+
+.titulo h1{
+color: #333;
+margin-bottom: 5px;
+}
+
+.titulo p{
+color: #666;
+}
+
+/* PAINÉIS */
+
+.painel{
+background: white;
+border: 1px solid #ddd;
+border-radius: 10px;
+padding: 25px;
+margin-bottom: 25px;
+}
+
+.cabecalho-painel{
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin-bottom: 20px;
+}
+
+.cabecalho-painel a{
+text-decoration: none;
+color: #4a6cf7;
+}
+
+.cabecalho-painel button{
+padding: 8px 16px;
+border: none;
+background: #4a6cf7;
+color: white;
+border-radius: 5px;
+cursor: pointer;
+}
+
+/* INTERESSES */
+
+.interesse{
+margin-bottom: 18px;
+}
+
+.interesse label{
+display: block;
+font-weight: bold;
+margin-bottom: 5px;
+}
+
+.interesse progress{
+width: 85%;
+height: 18px;
+}
+
+.interesse span{
+margin-left: 10px;
+font-weight: bold;
+}
+
+/* PASSOS */
+
+.passo{
+padding: 15px;
+border-bottom: 1px solid #eee;
+}
+
+.passo:last-child{
+border-bottom: none;
+}
+
+.passo h3{
+color: #333;
+margin-bottom: 5px;
+}
+
+.passo p{
+color: #666;
+}
+
+/* PLANO DE CARREIRA */
+
+.descricao{
+margin: 20px 0;
+color: #666;
+}
+
+.etapas{
+display: flex;
+justify-content: space-between;
+gap: 20px;
+margin-top: 20px;
+}
+
+.etapa{
+flex: 1;
+background-color: #f8f9fc;
+padding: 20px;
+border-radius: 10px;
+text-align: center;
+}
+
+.etapa h3{
+margin-bottom: 10px;
+color: #333;
+}
+
+.etapa p{
+color: #666;
+}
+
+.botao-centro{
+text-align: center;
+margin-top: 30px;
+}
+
+.botao-centro button{
+background-color: #4a6cf7;
+color: white;
+border: none;
+padding: 12px 25px;
+border-radius: 6px;
+cursor: pointer;
+font-size: 16px;
+}
+
+.botao-centro button:hover{
+opacity: 0.9;
+}
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    margin: 10px 0;
+}
+
+.sidebar a {
+    display: block;
+    padding: 12px;
+    background-color: #1e3a8a;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background-color: #2563eb;
+    
+}
